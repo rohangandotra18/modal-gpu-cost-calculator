@@ -1,0 +1,40 @@
+{
+  "checked": "2026-12-25",
+  "modal": {
+    "source": "https://modal.com/pricing",
+    "cpu_core_sec": 0.0000131,
+    "mem_gib_sec": 0.00000222,
+    "free_credit_month": 30,
+    "gpus": {
+      "T4": {"name": "Nvidia T4", "sec": 0.000150},
+      "L4": {"name": "Nvidia L4", "sec": 0.000206},
+      "A10": {"name": "Nvidia A10", "sec": 0.000275},
+      "L40S": {"name": "Nvidia L40S", "sec": 0.000553},
+      "A100-40GB": {"name": "Nvidia A100, 40 GB", "sec": 0.000608},
+      "A100-80GB": {"name": "Nvidia A100, 80 GB", "sec": 0.000747},
+      "RTX-PRO-6000": {"name": "Nvidia RTX PRO 6000", "sec": 0.000942},
+      "H100": {"name": "Nvidia H100 SXM5", "sec": 0.001192},
+      "H200": {"name": "Nvidia H200 SXM", "sec": 0.001386},
+      "B200": {"name": "Nvidia B200", "sec": 0.002081},
+      "B300": {"name": "Nvidia B300", "sec": 0.002497}
+    }
+  },
+  "servers": [
+    {"gpu": "T4", "provider": "Azure", "model": "NC4as T4 v3, East US", "hour": 0.526, "source": "https://prices.azure.com/api/retail/prices"},
+    {"gpu": "L4", "provider": "Runpod", "model": "L4 pod", "hour": 0.69, "source": "https://www.runpod.io/pricing"},
+    {"gpu": "A10", "provider": "Lambda", "model": "A10", "hour": 1.29, "source": "https://lambda.ai/pricing"},
+    {"gpu": "A10", "provider": "Azure", "model": "NV36ads A10 v5, East US", "hour": 3.20, "source": "https://prices.azure.com/api/retail/prices"},
+    {"gpu": "L40S", "provider": "Runpod", "model": "L40S pod", "hour": 1.09, "source": "https://www.runpod.io/pricing"},
+    {"gpu": "A100-40GB", "provider": "Lambda", "model": "A100 SXM 40 GB", "hour": 1.99, "source": "https://lambda.ai/pricing"},
+    {"gpu": "A100-80GB", "provider": "Runpod", "model": "A100 SXM pod", "hour": 2.19, "source": "https://www.runpod.io/pricing"},
+    {"gpu": "A100-80GB", "provider": "Azure", "model": "NC24ads A100 v4, East US", "hour": 3.673, "source": "https://prices.azure.com/api/retail/prices"},
+    {"gpu": "RTX-PRO-6000", "provider": "Runpod", "model": "RTX Pro 6000 pod", "hour": 2.69, "source": "https://www.runpod.io/pricing"},
+    {"gpu": "H100", "provider": "Runpod", "model": "H100 SXM pod", "hour": 4.39, "source": "https://www.runpod.io/pricing"},
+    {"gpu": "H100", "provider": "Lambda", "model": "H100 SXM", "hour": 4.89, "source": "https://lambda.ai/pricing"},
+    {"gpu": "H100", "provider": "Azure", "model": "NC40ads H100 v5, East US", "hour": 6.98, "source": "https://prices.azure.com/api/retail/prices"},
+    {"gpu": "H200", "provider": "Runpod", "model": "H200 pod", "hour": 5.29, "source": "https://www.runpod.io/pricing"},
+    {"gpu": "B200", "provider": "Lambda", "model": "B200 SXM6", "hour": 7.99, "source": "https://lambda.ai/pricing"},
+    {"gpu": "B200", "provider": "Runpod", "model": "B200 pod", "hour": 8.99, "source": "https://www.runpod.io/pricing"},
+    {"gpu": "B300", "provider": "Runpod", "model": "B300 pod", "hour": 9.29, "source": "https://www.runpod.io/pricing"}
+  ]
+}
